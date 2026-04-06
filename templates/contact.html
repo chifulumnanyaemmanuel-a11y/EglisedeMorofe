@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Église de Morofé</title>
+
+    <!-- Google font (modern, readable) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header class="main-header">
+    <div class="header-top">
+        <div class="logo logo-image">
+            <img src="{{ url_for('static', filename='images/logo.png') }}" width="62" height="62" alt="Logo Assemblée de Morofé" />
+        </div>
+        <div class="header-title">
+            <h1>Assemblée de Morofé</h1>
+            <p class="hero-subtitle">Un lieu de foi, de partage et de paix à Yamoussoukro</p>
+        </div>
+    </div>
+    <nav>
+        <a href="/">Accueil</a>
+        <a href="/about">À propos</a>
+        <a href="/events">Événements</a>
+        <a href="/contact">Contact</a>
+        <button id="themeToggle" class="theme-toggle" aria-label="Basculer le thème">🌙</button>
+    </nav>
+</header>
+
+<section class="contact-section">
+    <h2>Contactez-nous</h2>
+    <p>Nous sommes là pour vous aider. N'hésitez pas à nous contacter pour toute question, prière ou information.</p>
+
+    <div class="contact-content">
+        <div class="contact-info">
+            <div class="info-item">
+                <h3>📍 Adresse</h3>
+                <p>Près de la station Districom du corridor Nord, en face du cimetière<br>Morofé, Yamoussoukro<br>Côte d'Ivoire</p>
+            </div>
+
+            <div class="info-item">
+                <h3>📞 Téléphone</h3>
+                <p>(+225) 07 07 41 02 78<br>(+225) 07 10 24 72 71</p>
+            </div>
+
+            <div class="info-item">
+                <h3>✉ Email</h3>
+                <p>milfrerejean@gmail.com<br>eglisedemorofé@gmail.com</p>
+            </div>
+
+            <div class="info-item">
+                <h3>⏰ Horaires d'ouverture</h3>
+                <p>Dimanche: 09:00 - 12:00<br>Mercredi: 19:00 - 21:00<br>Vendredi: 19:00 - 21:00</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h3>Envoyez-nous un message</h3>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Nom complet</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Téléphone (optionnel)</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Sujet</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Choisissez un sujet</option>
+                        <option value="general">Question générale</option>
+                        <option value="prayer">Demande de prière</option>
+                        <option value="event">Information sur un événement</option>
+                        <option value="volunteer">Bénévolat</option>
+                        <option value="other">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Envoyer le message</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-row">
+        <div class="footer-col">
+            <div class="social-row">
+                <a href="#" aria-label="Facebook"><span class="social-icon"></span></a>
+                <a href="#" aria-label="YouTube"><span class="social-icon"></span></a>
+                <a href="#" aria-label="X"><span class="social-icon"></span></a>
+                <a href="#" aria-label="TikTok"><span class="social-icon"></span></a>
+            </div>
+            <h3>Liens Rapides</h3>
+            <ul>
+                <li><a href="/">Accueil</a></li>
+                <li><a href="/about">À propos</a></li>
+                <li><a href="/events">Événements</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h3>Situation</h3>
+            <p>📍 Près de la station Districom du corridor Nord, en face du cimetière, Morofé, Yamoussoukro, Côte d'Ivoire</p>
+        </div>
+        <div class="footer-col">
+            <h3>Contacts</h3>
+            <p>📞 (+225) 07 07 41 02 78 / 07 10 24 72 71</p>
+            <p>✉ milfrerejean@gmail.com / eglisedemorofé@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Assemblée de Morofé. Tous droits réservés.</p>
+    </div>
+</footer>
+
+<button id="scrollTopBtn" aria-label="Monter en haut">↑</button>
+
+<script>
+const scrollBtn = document.getElementById('scrollTopBtn');
+const themeToggle = document.getElementById('themeToggle');
+const root = document.documentElement;
+
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 260) scrollBtn.classList.add('show');
+    else scrollBtn.classList.remove('show');
+});
+
+scrollBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+themeToggle.addEventListener('click', () => {
+    const isDark = root.classList.toggle('dark-mode');
+    themeToggle.textContent = isDark ? '☀️' : '🌙';
+});
+</script>
+
+</body>
+</html>

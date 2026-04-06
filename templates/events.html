@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Événements - Église de Morofé</title>
+
+    <!-- Google font (modern, readable) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header class="main-header">
+    <div class="header-top">
+        <div class="logo logo-image">
+            <img src="{{ url_for('static', filename='images/logo.png') }}" width="62" height="62" alt="Logo Assemblée de Morofé" />
+        </div>
+        <div class="header-title">
+            <h1>Assemblée de Morofé</h1>
+            <p class="hero-subtitle">Un lieu de foi, de partage et de paix à Yamoussoukro</p>
+        </div>
+    </div>
+    <nav>
+        <a href="/">Accueil</a>
+        <a href="/about">À propos</a>
+        <a href="/events">Événements</a>
+        <a href="/contact">Contact</a>
+        <button id="themeToggle" class="theme-toggle" aria-label="Basculer le thème">🌙</button>
+    </nav>
+</header>
+
+<section class="events-section">
+    <h2>Événements à Venir</h2>
+    <p>Découvrez nos prochains événements et rejoignez-nous pour des moments de célébration, de prière et de communauté.</p>
+
+    <div class="events-grid">
+        <div class="event-card">
+            <div class="event-date">
+                <span class="day">15</span>
+                <span class="month">Avril</span>
+            </div>
+            <div class="event-content">
+                <h3>Culte Dominical Spécial</h3>
+                <p>Célébration spéciale avec musique et témoignages. Venez nombreux !</p>
+                <p class="event-time">📅 Dimanche 15 Avril 2026 - 09:00</p>
+                <p class="event-location">📍 Église de Morofé</p>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <div class="event-date">
+                <span class="day">22</span>
+                <span class="month">Avril</span>
+            </div>
+            <div class="event-content">
+                <h3>Étude Biblique</h3>
+                <p>Série sur les paraboles de Jésus. Ouvert à tous les niveaux.</p>
+                <p class="event-time">📅 Mercredi 22 Avril 2026 - 19:00</p>
+                <p class="event-location">📍 Salle communautaire</p>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <div class="event-date">
+                <span class="day">30</span>
+                <span class="month">Avril</span>
+            </div>
+            <div class="event-content">
+                <h3>Journée de Service Communautaire</h3>
+                <p>Aide aux familles dans le besoin et nettoyage du quartier.</p>
+                <p class="event-time">📅 Samedi 30 Avril 2026 - 08:00</p>
+                <p class="event-location">📍 Différents sites à Morofé</p>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <div class="event-date">
+                <span class="day">5</span>
+                <span class="month">Mai</span>
+            </div>
+            <div class="event-content">
+                <h3>Soirée de Prière</h3>
+                <p>Moment de prière collective pour notre communauté et notre pays.</p>
+                <p class="event-time">📅 Vendredi 5 Mai 2026 - 19:00</p>
+                <p class="event-location">📍 Église de Morofé</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="upcoming-events">
+        <h3>Événements Récurrents</h3>
+        <div class="recurring-events">
+            <div class="recurring-event">
+                <h4>Culte du Dimanche</h4>
+                <p>Chaque dimanche à 09:00 - Célébration, enseignement et communion.</p>
+            </div>
+            <div class="recurring-event">
+                <h4>Réunion du Mercredi</h4>
+                <p>Chaque mercredi à 19:00 - Étude biblique et prière.</p>
+            </div>
+            <div class="recurring-event">
+                <h4>Réunion du Vendredi</h4>
+                <p>Chaque vendredi à 19:00 - Louange, adoration et partage.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-row">
+        <div class="footer-col">
+            <div class="social-row">
+                <a href="#" aria-label="Facebook"><span class="social-icon"></span></a>
+                <a href="#" aria-label="YouTube"><span class="social-icon"></span></a>
+                <a href="#" aria-label="X"><span class="social-icon"></span></a>
+                <a href="#" aria-label="TikTok"><span class="social-icon"></span></a>
+            </div>
+            <h3>Liens Rapides</h3>
+            <ul>
+                <li><a href="/">Accueil</a></li>
+                <li><a href="/about">À propos</a></li>
+                <li><a href="/events">Événements</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h3>Situation</h3>
+            <p>📍 Près de la station Districom du corridor Nord, en face du cimetière, Morofé, Yamoussoukro, Côte d'Ivoire</p>
+        </div>
+        <div class="footer-col">
+            <h3>Contacts</h3>
+            <p>📞 (+225) 07 07 41 02 78 / 07 10 24 72 71</p>
+            <p>✉ milfrerejean@gmail.com / eglisedemorofé@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Assemblée de Morofé. Tous droits réservés.</p>
+    </div>
+</footer>
+
+<button id="scrollTopBtn" aria-label="Monter en haut">↑</button>
+
+<script>
+const scrollBtn = document.getElementById('scrollTopBtn');
+const themeToggle = document.getElementById('themeToggle');
+const root = document.documentElement;
+
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 260) scrollBtn.classList.add('show');
+    else scrollBtn.classList.remove('show');
+});
+
+scrollBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+themeToggle.addEventListener('click', () => {
+    const isDark = root.classList.toggle('dark-mode');
+    themeToggle.textContent = isDark ? '☀️' : '🌙';
+});
+</script>
+
+</body>
+</html>

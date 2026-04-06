@@ -1,0 +1,28 @@
+{
+  // Ensure HTML files (including Flask/Jinja templates) get proper HTML language features.
+  "files.associations": {
+    "*.html": "html",
+    "templates/*.html": "html"
+  },
+
+  // Enable Emmet/snippets for Jinja templates as HTML.
+  "emmet.includeLanguages": {
+    "jinja-html": "html",
+    "django-html": "html"
+  },
+
+  // Enable suggestions and trigger characters for HTML editing.
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.tabCompletion": "on",
+
+  // Ensure auto-closing of HTML tags and quotes/brackets.
+  "html.autoClosingTags": true,
+  "editor.autoClosingBrackets": "languageDefined",
+  "editor.autoClosingQuotes": "languageDefined",
+  "editor.autoClosingOvertype": "auto"
+}
