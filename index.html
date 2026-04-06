@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="static/css/style.css">
 </head>
 
 <body>
@@ -18,7 +18,7 @@
 <header class="main-header">
     <div class="header-top">
         <div class="logo logo-image">
-            <img src="{{ url_for('static', filename='images/logo.png') }}" width="62" height="62" alt="Logo Assemblée de Morofé" />
+            <img src="static/images/logo.png" width="62" height="62" alt="Logo Assemblée de Morofé" />
         </div>
         <div class="header-title">
             <h1>Assemblée de Morofé</h1>
@@ -26,15 +26,15 @@
         </div>
     </div>
     <nav>
-        <a href="/">Accueil</a>
-        <a href="/about">À propos</a>
-        <a href="/events">Événements</a>
-        <a href="/contact">Contact</a>
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="events.html">Événements</a>
+        <a href="contact.html">Contact</a>
         <button id="themeToggle" class="theme-toggle" aria-label="Basculer le thème">🌙</button>
     </nav>
 </header>
 
-<section class="cover-section" style="background-image: url('{{ url_for('static', filename='images/cover page.png') }}')">
+<section class="cover-section" style="background-image: url('static/images/cover-page.png')">
     <div class="cover-overlay"></div>
     <div class="cover-content">
         <h2>Bienvenu à l'Église de Morofé</h2>
@@ -56,17 +56,17 @@
 
 <div class="cards">
     <div class="card">
-        <img src="{{ url_for('static', filename='images/foi 2.png') }}" alt="Foi" class="card-image">
+        <img src="static/images/foi-2.png" alt="Foi" class="card-image">
         <h3>Foi</h3>
         <p>Chaque semaine, nous partageons des messages puissants qui nourrissent la foi et transforment les cœurs.</p>
     </div>
     <div class="card">
-        <img src="{{ url_for('static', filename='images/communauté.png') }}" alt="Communauté" class="card-image">
+        <img src="static/images/communaute.png" alt="Communauté" class="card-image">
         <h3>Communauté</h3>
         <p>Rejoignez une communauté bienveillante où l'on prie, encourage et grandit ensemble dans l'amour.</p>
     </div>
     <div class="card">
-        <img src="{{ url_for('static', filename='images/service.png') }}" alt="Service" class="card-image">
+        <img src="static/images/service.png" alt="Service" class="card-image">
         <h3>Service</h3>
         <p>Participez à nos actions de service social pour aider les familles, les jeunes et les personnes vulnérables.</p>
     </div>
@@ -74,7 +74,7 @@
 
 <section class="mission-vision">
     <div class="info-block">
-        <img src="{{ url_for('static', filename='images/mission.png') }}" alt="Mission" class="info-block-image">
+        <img src="static/images/mission.png" alt="Mission" class="info-block-image">
         <div class="info-block-content">
             <h3>Notre Mission</h3>
             <p>Accompagner chaque croyant dans une relation vivante avec Jésus, offrir une communauté accueillante et développer des actions concrètes qui apportent l'espérance, la guérison et l'entraide dans notre ville.</p>
@@ -82,7 +82,7 @@
         </div>
     </div>
     <div class="info-block">
-        <img src="{{ url_for('static', filename='images/vision.png') }}" alt="Vision" class="info-block-image">
+        <img src="static/images/vision.png" alt="Vision" class="info-block-image">
         <div class="info-block-content">
             <h3>Notre Vision</h3>
             <p>Être une église rayonnante où chaque maison est touchée par l'amour de Dieu, où la foi est vivante, la générosité est contagieuse, et la génération future est formée pour servir avec excellence et conviction.</p>
@@ -90,7 +90,7 @@
         </div>
     </div>
     <div class="info-block">
-        <img src="{{ url_for('static', filename='images/pasteur.png') }}" alt="Pasteur" class="info-block-image">
+        <img src="static/images/pasteur.png" alt="Pasteur" class="info-block-image">
         <div class="info-block-content">
             <h3>Mot du pasteur</h3>
             <p>Nous croyons en un réveil de cœur: dans chaque famille, chaque quartier et chaque cœur blessé, Dieu restaure. Je vous invite à grandir dans la prière, la lecture de la Bible et la compassion active. Ensemble, avançons avec foi pour voir des vies transformées.</p>
@@ -110,10 +110,10 @@
             </div>
             <h3>Liens Rapides</h3>
             <ul>
-                <li><a href="/">Accueil</a></li>
-                <li><a href="/about">À propos</a></li>
-                <li><a href="/events">Événements</a></li>
-                <li><a href="/contact">Contact</a></li>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="events.html">Événements</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>
         <div class="footer-col">

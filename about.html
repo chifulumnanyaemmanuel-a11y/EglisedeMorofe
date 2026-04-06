@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="static/css/style.css">
 </head>
 
 <body>
@@ -18,7 +18,7 @@
 <header class="main-header">
     <div class="header-top">
         <div class="logo logo-image">
-            <img src="{{ url_for('static', filename='images/logo.png') }}" width="62" height="62" alt="Logo Assemblée de Morofé" />
+            <img src="static/images/logo.png" width="62" height="62" alt="Logo Assemblée de Morofé" />
         </div>
         <div class="header-title">
             <h1>Assemblée de Morofé</h1>
@@ -26,10 +26,10 @@
         </div>
     </div>
     <nav>
-        <a href="/">Accueil</a>
-        <a href="/about">À propos</a>
-        <a href="/events">Événements</a>
-        <a href="/contact">Contact</a>
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="events.html">Événements</a>
+        <a href="contact.html">Contact</a>
         <button id="themeToggle" class="theme-toggle" aria-label="Basculer le thème">🌙</button>
     </nav>
 </header>
@@ -73,10 +73,10 @@
             </div>
             <h3>Liens Rapides</h3>
             <ul>
-                <li><a href="/">Accueil</a></li>
-                <li><a href="/about">À propos</a></li>
-                <li><a href="/events">Événements</a></li>
-                <li><a href="/contact">Contact</a></li>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="events.html">Événements</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>
         <div class="footer-col">
